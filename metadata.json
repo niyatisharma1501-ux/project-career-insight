@@ -1,0 +1,6 @@
+{
+  "name": "Career Insight",
+  "description": "An interactive career platform featuring an advanced AI Resume Builder, ATS Analyzer, templates, LinkedIn optimizer, and school stream counselor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
